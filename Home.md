@@ -66,3 +66,16 @@ All the issues can be seen at one place in the ZenHub Boards
 The graphical representation of the work progress can also be tracked in the Zen Hub Burndown Chart
 
 ![Zenhub_burndownchart](https://user-images.githubusercontent.com/22124420/63623780-18160600-c5c0-11e9-8ce0-6a6da54ffbcd.JPG)
+
+## Creately
+
+Creately is a dynamic diagramming tool that helps in building diagrams, be they flowcharts, infographics, or others.
+
+**Fun Facts about Creately:**
+
+* Creately was ranked in top 10 web apps in Asia
+* Creately covered twice in German language magazine in 2010 and 2009.
+* Creately was nominated as one of the best RIA applications in the world by users and readers of O'Reilly RIA website.
+
+1. How to sign up for Creately:
+
