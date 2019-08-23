@@ -1,1 +1,1 @@
-this is a sample footer
+sample footer
