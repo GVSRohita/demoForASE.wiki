@@ -32,4 +32,12 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 * There are various features in here where you can create track and close the issue 
 * Also you can see the blockages in the issue and thereby try resolving them
 
+### Issue
+![Zenhub_issue](https://user-images.githubusercontent.com/22124420/63623006-029fdc80-c5be-11e9-812a-c96c46a0a8a6.JPG)
+### Creating an issue
+![Zenhub_issueCreation](https://user-images.githubusercontent.com/22124420/63623013-06336380-c5be-11e9-81f9-82111c739c8b.JPG)
+### Tracking an issue
+![Zenhub_issueTracking](https://user-images.githubusercontent.com/22124420/63623016-092e5400-c5be-11e9-8bf5-80620043b43f.JPG)
+### Closing an issue
+![Zenhub_issueClosing](https://user-images.githubusercontent.com/22124420/63623021-0af81780-c5be-11e9-90d7-d3430a4002c5.JPG)
 
