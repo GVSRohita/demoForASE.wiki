@@ -99,7 +99,7 @@ You can create UML diagrams just by dragging and dropping the required shapes an
 
 ![creatly](https://user-images.githubusercontent.com/22124420/63625232-9b395b00-c5c4-11e9-8791-a15d0fe69b0c.JPG)
 
-## Brackets IDE:
+## Brackets IDE
 Brackets is a source code editor with a primary focus on web development. It is free and open-source software, created by Adobe systems, and is currently maintained on GitHub by Adobe and other open-source developers. Brackets is cross-platform, available for macOS, Windows, and most Linux distributions. It is written in JavaScript, HTML and CSS. The main purpose of brackets is its live HTML, CSS and JavaScript editing functionality
 
 1. Installation Steps:
@@ -112,7 +112,7 @@ Brackets is a source code editor with a primary focus on web development. It is 
 
 ![brackets](https://user-images.githubusercontent.com/22124420/63626465-d89fe780-c5c8-11e9-9f66-1223de1c1c3c.JPG)
 
-## Node JS:
+## Node JS
 Node.js is an asynchronous event driven JavaScript runtime, designed to build scalable network applications.
 
 1. Installation Steps:
@@ -123,7 +123,7 @@ Node.js is an asynchronous event driven JavaScript runtime, designed to build sc
 
 ![node](https://user-images.githubusercontent.com/22124420/63626467-d89fe780-c5c8-11e9-9335-32e4f7ca574d.JPG)
 
-## Ionic:
+## Ionic
 Ionic is an HTML5 mobile app development framework targeted at building hybrid mobile apps. Hybrid apps are essentially small websites running in a browser shell in an app that have access to the native platform layer.
 
 Ionic is the front-end UI framework that handles all of the look and feel and UI interactions your app needs in order to be compelling. Ionic also gives you some opinionated but powerful ways to build mobile applications that eclipse existing HTML5 development frameworks.
