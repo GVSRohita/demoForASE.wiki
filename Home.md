@@ -24,6 +24,6 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 * The plugin helps in logging in into Zen Hub with your GitHub credentials
 * Once you're done there will be a tab added and hence it is free to access your GitHub
 
-
+![Zenhub_plugin](https://user-images.githubusercontent.com/22124420/63622640-eb142400-c5bc-11e9-9ed0-f68db08e7dc5.JPG)
 
 
