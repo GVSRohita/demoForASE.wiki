@@ -41,3 +41,18 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 ### Closing an issue
 ![Zenhub_issueClosing](https://user-images.githubusercontent.com/22124420/63623021-0af81780-c5be-11e9-90d7-d3430a4002c5.JPG)
 
+Also, we can add milestones in order to set the targets on issues. Thereby, we can keep an easy track on the issue and how far is it being resolved 
+
+images...
+
+We can also update the milestones by resolving the issues and moving the issues to the corresponding tabs. In this way the milestone progress can also be tracked.
+
+images...
+
+All the issues can be seen at one place in the ZenHub Boards
+
+images...
+
+The graphical representation of the work progress can also be tracked in the Zen Hub Burndown Chart
+
+images...
