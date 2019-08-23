@@ -99,5 +99,42 @@ You can create UML diagrams just by dragging and dropping the required shapes an
 
 ![creatly](https://user-images.githubusercontent.com/22124420/63625232-9b395b00-c5c4-11e9-8791-a15d0fe69b0c.JPG)
 
+## Brackets IDE:
+Brackets is a source code editor with a primary focus on web development. It is free and open-source software, created by Adobe systems, and is currently maintained on GitHub by Adobe and other open-source developers. Brackets is cross-platform, available for macOS, Windows, and most Linux distributions. It is written in JavaScript, HTML and CSS. The main purpose of brackets is its live HTML, CSS and JavaScript editing functionality
+
+1. Installation Steps:
+
+* Go to http://brackets.io/
+* Download the Brackets.exe file
+* Once the downloading is done the installation of brackets in the local can be done
+* After this you are free to use the Brackets IDE in your local machine.
+* You can also add extra plugins in order to have a better developer experience
+
+images...
+
+## Node JS:
+Node.js is an asynchronous event driven JavaScript runtime, designed to build scalable network applications.
+
+1. Installation Steps:
+
+Go to jshttps://nodejs.org/en/
+Download the latest version of Node JS available
+Once the .exe file is installed you're free to use the Node JS
+
+images..
+
+## Ionic:
+Ionic is an HTML5 mobile app development framework targeted at building hybrid mobile apps. Hybrid apps are essentially small websites running in a browser shell in an app that have access to the native platform layer.
+
+Ionic is the front-end UI framework that handles all of the look and feel and UI interactions your app needs in order to be compelling. Ionic also gives you some opinionated but powerful ways to build mobile applications that eclipse existing HTML5 development frameworks.
+
+1. Installation Steps:
+* If your Node JS installation is done you are half way through the ionic installation too
+* Give the command: **npm install -g cordova ionic** in the node js command prompt in order to get the required packages installed
+
+images...
+
+
+
 
 
