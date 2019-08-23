@@ -117,9 +117,9 @@ Node.js is an asynchronous event driven JavaScript runtime, designed to build sc
 
 1. Installation Steps:
 
-Go to jshttps://nodejs.org/en/
-Download the latest version of Node JS available
-Once the .exe file is installed you're free to use the Node JS
+* Go to jshttps://nodejs.org/en/
+* Download the latest version of Node JS available
+* Once the .exe file is installed you're free to use the Node JS
 
 ![node](https://user-images.githubusercontent.com/22124420/63626467-d89fe780-c5c8-11e9-9335-32e4f7ca574d.JPG)
 
