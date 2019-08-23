@@ -79,3 +79,24 @@ Creately is a dynamic diagramming tool that helps in building diagrams, be they 
 
 1. How to sign up for Creately:
 
+* Go to https://creately.com/ 
+* Sign up for Creately
+* Fill in the required details
+* Verify with your email id
+* Once everything is done you are good to go with Creately
+
+2. Features of Creately:
+
+Once you Sign up you're free to use all the tools which helps in creating images in whichever field you may choose such as:
+
+* Marketing
+* Engineering
+* HR and Operations
+* Finances and 
+* Education
+
+You can create UML diagrams just by dragging and dropping the required shapes and thereby creating big and complex class diagrams.
+
+images...
+
+
