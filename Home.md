@@ -19,10 +19,10 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 2. Installation steps:
 
 * Go to https://www.zenhub.io/
-Add "Zen Hub to GitHub" in chrome or firefox browser
-Once the plugin is installed you can view the same in the chrome extensions
-The plugin helps in logging in into Zen Hub with your GitHub credentials
-Once you're done there will be a tab added and hence it is free to access your GitHub
+* Add "Zen Hub to GitHub" in chrome or firefox browser
+* Once the plugin is installed you can view the same in the chrome extensions
+* The plugin helps in logging in into Zen Hub with your GitHub credentials
+* Once you're done there will be a tab added and hence it is free to access your GitHub
 
 
 
