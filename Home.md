@@ -26,4 +26,7 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 
 ![Zenhub_plugin](https://user-images.githubusercontent.com/22124420/63622640-eb142400-c5bc-11e9-9ed0-f68db08e7dc5.JPG)
 
+3. Features of Zen Hub:
+
+We can add issues under the issues tab in Zen Hub
 
