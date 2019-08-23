@@ -110,7 +110,7 @@ Brackets is a source code editor with a primary focus on web development. It is 
 * After this you are free to use the Brackets IDE in your local machine.
 * You can also add extra plugins in order to have a better developer experience
 
-images...
+![brackets](https://user-images.githubusercontent.com/22124420/63626465-d89fe780-c5c8-11e9-9f66-1223de1c1c3c.JPG)
 
 ## Node JS:
 Node.js is an asynchronous event driven JavaScript runtime, designed to build scalable network applications.
@@ -121,7 +121,7 @@ Go to jshttps://nodejs.org/en/
 Download the latest version of Node JS available
 Once the .exe file is installed you're free to use the Node JS
 
-images..
+![node](https://user-images.githubusercontent.com/22124420/63626467-d89fe780-c5c8-11e9-9335-32e4f7ca574d.JPG)
 
 ## Ionic:
 Ionic is an HTML5 mobile app development framework targeted at building hybrid mobile apps. Hybrid apps are essentially small websites running in a browser shell in an app that have access to the native platform layer.
@@ -132,8 +132,7 @@ Ionic is the front-end UI framework that handles all of the look and feel and UI
 * If your Node JS installation is done you are half way through the ionic installation too
 * Give the command: **npm install -g cordova ionic** in the node js command prompt in order to get the required packages installed
 
-images...
-
+![ionic](https://user-images.githubusercontent.com/22124420/63626466-d89fe780-c5c8-11e9-9a0b-492e99e11cf4.JPG)
 
 
 
