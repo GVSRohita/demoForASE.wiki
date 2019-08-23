@@ -43,16 +43,19 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 
 Also, we can add milestones in order to set the targets on issues. Thereby, we can keep an easy track on the issue and how far is it being resolved 
 
-images...
+![Zenhub_milestoneCreation](https://user-images.githubusercontent.com/22124420/63623781-18160600-c5c0-11e9-902e-6aeb403f67e9.JPG)
+![Zenhub_milestoneIssue](https://user-images.githubusercontent.com/22124420/63623782-18160600-c5c0-11e9-9afb-4f06806312eb.JPG)
 
 We can also update the milestones by resolving the issues and moving the issues to the corresponding tabs. In this way the milestone progress can also be tracked.
 
-images...
+![zenhub_milestoneIssueResolving](https://user-images.githubusercontent.com/22124420/63623783-18160600-c5c0-11e9-83a9-ba83d96031cd.JPG)
+![zenhub_milestoneProgress](https://user-images.githubusercontent.com/22124420/63623784-18160600-c5c0-11e9-8840-8e7a35a2af1a.JPG)
+![zenhub_milestonProgress](https://user-images.githubusercontent.com/22124420/63623785-18160600-c5c0-11e9-869d-ea4ee33d0f55.JPG)
 
 All the issues can be seen at one place in the ZenHub Boards
 
-images...
+![zenhub_boards](https://user-images.githubusercontent.com/22124420/63623779-18160600-c5c0-11e9-93fa-2ea85b419b12.JPG)
 
 The graphical representation of the work progress can also be tracked in the Zen Hub Burndown Chart
 
-images...
+![Zenhub_burndownchart](https://user-images.githubusercontent.com/22124420/63623780-18160600-c5c0-11e9-8ce0-6a6da54ffbcd.JPG)
