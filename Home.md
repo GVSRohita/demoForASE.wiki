@@ -28,5 +28,8 @@ Zen Hub is the project management tool which is used to integrate with GitHub na
 
 3. Features of Zen Hub:
 
-We can add issues under the issues tab in Zen Hub
+* We can add issues under the issues tab in Zen Hub
+* There are various features in here where you can create track and close the issue 
+* Also you can see the blockages in the issue and thereby try resolving them
+
 
