@@ -150,9 +150,11 @@ For more information: https://www.jetbrains.com/webstorm/
 * Double click on the .exe file (from downloads) then IDE will start installing
 * Once the installation is done we should activate WebStorm license by providing credentials.
 * Once we log in, we are ready to use the IDE
+
 _If you use the student account to login to JetBrains which provides a 1-year subscription for free._
 
-images...
+![jetbrains](https://user-images.githubusercontent.com/22124420/63631522-7823a100-c5ee-11e9-921e-d40de1914da3.JPG)
+
 
 ## Brackets IDE
 Brackets is a source code editor with a primary focus on web development. It is free and open-source software, created by Adobe systems, and is currently maintained on GitHub by Adobe and other open-source developers. Brackets is cross-platform, available for macOS, Windows, and most Linux distributions. It is written in JavaScript, HTML and CSS. The main purpose of brackets is its live HTML, CSS and JavaScript editing functionality
