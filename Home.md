@@ -33,7 +33,7 @@ GitHub is a learn and share platform where multiple people/organizations can wor
 •	Install and Run GitHub
 Note: You should have 64-bit operating system to run GitHub desktop version
 
-images
+![gitdesktop](https://user-images.githubusercontent.com/22124420/63631333-94720e80-c5eb-11e9-8a02-678630908533.JPG)
 
 ## Zen Hub Plugin
 Zen Hub is the project management tool which is used to integrate with GitHub natively. It helps in the development of softwares in a much better and robust way. It not only helps the developers track their work progress but also helps the managers know about the challenges their teammates face while working on the respective modules. This regularises the work and helps it go much more smoother and quicker in the long run thereby enhancing productivity of the team.
