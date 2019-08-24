@@ -1,7 +1,36 @@
 # Software Installations and Frameworks
 ### Author: Rohita Goparaju
 
+In this tutorial let us understand the overview and installation process for the some of the technologies widely used in today's IT world.
+1.	GitHub
+2.	Zen Hub
+3.	Creately
+4.	JetBrains WebStorm
+5.	Brackets IDE
+6.	Node.js
+7.	Ionic
 ## Github
+GitHub is a learn and share platform where multiple people/organizations can work together to build software. It is a web-based hosting service for version control and source code management.
+1. GitHub Features:
+•	Source Code management
+•	Git Clone
+•	Issue Tracking
+•	Wikis for documentation
+•	Email Notifications
+•	Project Management
+•	Integration
+•	Team Management
+•	Social Coding
+•	Code Hosting
+2. Steps for signing up in GitHub
+•	Create a GitHub account by providing required information
+•	Verify Email address while creating the account
+3. Steps to Installation of GitHub - Desktop Version
+•	Download GitHub Desktop
+•	Install and Run GitHub
+Note: You should have 64-bit operating system to run GitHub desktop version
+
+
 
 ## Zen Hub Plugin
 Zen Hub is the project management tool which is used to integrate with GitHub natively. It helps in the development of softwares in a much better and robust way. It not only helps the developers track their work progress but also helps the managers know about the challenges their teammates face while working on the respective modules. This regularises the work and helps it go much more smoother and quicker in the long run thereby enhancing productivity of the team.
