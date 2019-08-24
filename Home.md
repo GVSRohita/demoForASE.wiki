@@ -12,25 +12,26 @@ In this tutorial let us understand the overview and installation process for the
 ## Github
 GitHub is a learn and share platform where multiple people/organizations can work together to build software. It is a web-based hosting service for version control and source code management.
 1. GitHub Features:
-•	Source Code management
-•	Git Clone
-•	Issue Tracking
-•	Wikis for documentation
-•	Email Notifications
-•	Project Management
-•	Integration
-•	Team Management
-•	Social Coding
-•	Code Hosting
+* Source Code management
+* Git Clone
+* Issue Tracking
+* Wikis for documentation
+* Email Notifications
+* Project Management
+* Integration
+* Team Management
+* Social Coding
+* Code Hosting
+
 2. Steps for signing up in GitHub
-•	Create a GitHub account by providing required information
-•	Verify Email address while creating the account
+* Create a GitHub account by providing required information
+* Verify Email address while creating the account
 
 ![Github](https://user-images.githubusercontent.com/22124420/63631096-17916580-c5e8-11e9-819c-ac5320a1aed8.JPG)
 
 3. Steps to Installation of GitHub - Desktop Version
-•	Download GitHub Desktop
-•	Install and Run GitHub
+* Download GitHub Desktop
+* Install and Run GitHub
 Note: You should have 64-bit operating system to run GitHub desktop version
 
 ![gitdesktop](https://user-images.githubusercontent.com/22124420/63631333-94720e80-c5eb-11e9-8a02-678630908533.JPG)
