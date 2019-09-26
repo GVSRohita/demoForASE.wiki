@@ -195,6 +195,7 @@ Ionic is the front-end UI framework that handles all of the look and feel and UI
 
 ![ionic](https://user-images.githubusercontent.com/22124420/63626466-d89fe780-c5c8-11e9-9a0b-492e99e11cf4.JPG)
 
+<img width="1037" alt="6" src="https://user-images.githubusercontent.com/22124420/65721385-92c6bb00-e06f-11e9-9878-a373c93fe3a1.png">
 
 
 
